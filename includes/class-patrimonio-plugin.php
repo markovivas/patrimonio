@@ -187,7 +187,7 @@ class Patrimonio_Plugin {
 
         ob_start();
         ?>
-        <div class="pat-container">
+        <div class="pat-container pat-container-wide">
             <div class="pat-card">
                 <div class="pat-card-header">
                     <h2>Solicitar Transferência de Patrimônio</h2>
