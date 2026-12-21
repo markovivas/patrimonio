@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name: Patrimônio - Transferências
- * Description: Sistema de solicitação e aprovação de transferências de patrimônio.
- * Version: 1.0.0
- * Author: Dev9
+ * Description: Sistema de solicitação e aprovação de transferências de patrimônio. [patrimonio_form]
+ * Version: 2.0.0
+ * Author: Marco Antonio Vivas
  * Text Domain: patrimonio
  */
 
